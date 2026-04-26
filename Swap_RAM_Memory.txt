@@ -1,0 +1,12 @@
+# Swap RAM Memory
+sudo fallocate -l 8G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+
+# 3. Max power mode
+sudo nvpmodel -m 2
+sudo jetson_clocks
+
+# 4. Kill service no need
+sudo systemctl stop bluetooth

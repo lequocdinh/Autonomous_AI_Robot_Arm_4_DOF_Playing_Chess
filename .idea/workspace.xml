@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="eaf44eb3-5dbb-4524-8d19-d760647bca77" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0017.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0017.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0040.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0040.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0056.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0056.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0082.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0082.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0187.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/train/images/plus_img_0187.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/valid/images/valid_img_0022.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/Dataset/Chess_Pieces_Original/valid/images/valid_img_0022.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Test_Computer_Vision/JSON_Convert_MakeSenseAI_Tool.py" beforeDir="false" afterPath="$PROJECT_DIR$/Test_Computer_Vision/JSON_Convert_MakeSenseAI_Tool.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="38TsqGaCFS4vqv64BOLdUEHNo0F" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-975db3bf15a3-31b6be0877a2-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.18034.82" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="eaf44eb3-5dbb-4524-8d19-d760647bca77" name="Changes" comment="" />
+      <created>1768835084506</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768835084506</updated>
+    </task>
+    <servers />
+  </component>
+</project>
