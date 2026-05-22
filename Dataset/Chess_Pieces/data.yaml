@@ -1,0 +1,21 @@
+path:
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 12
+names:
+  [
+    "B-bishop",
+    "B-king",
+    "B-knight",
+    "B-pawn",
+    "B-queen",
+    "B-rook",
+    "W-bishop",
+    "W-king",
+    "W-knight",
+    "W-pawn",
+    "W-queen",
+    "W-rook",
+  ]
